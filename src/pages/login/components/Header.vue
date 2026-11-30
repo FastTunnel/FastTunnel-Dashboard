@@ -1,6 +1,6 @@
 <template>
   <header class="login-header">
-    <logo-full-icon class="logo" />
+    <brand-mark class="fasttunnel-logo" />
     <div class="operations-container">
       <t-button theme="default" shape="square" variant="text" @click="navToGitHub">
         <t-icon name="logo-github" class="icon" />
@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import LogoFullIcon from '@/assets/assets-logo-full.svg?component';
+import BrandMark from '@/assets/assets-t-logo.svg?component';
 import { useSettingStore } from '@/store';
 
 const settingStore = useSettingStore();
@@ -44,8 +44,9 @@ const navToHelper = () => {
   backdrop-filter: blur(5px);
   color: var(--td-text-color-primary);
 
-  .logo {
-    width: 188px;
+  .fasttunnel-logo {
+    width: 36px;
+    height: 36px;
   }
 
   .operations-container {
